@@ -10,7 +10,7 @@ import os
 LETTER = (
     "Dear future me,\n"
     "\n"
-    "I sold the winner too fast. It was up $140 and I grabbed it, "
+    "I sold the winner too fast. It was up $140 and I pocketed it, "
     "because locking it in felt safe. Then I held the loser for seven "
     "months, because selling it meant admitting I was wrong.\n"
     "\n"
